@@ -76,7 +76,7 @@
   },
   "devDependencies": {
     "typescript": "^5.7.2",
-    "vitest": "^2.1.0",
+    "vitest": "^4.1.0",
     "@biomejs/biome": "^1.9.4",
     "fast-check": "^3.23.2"
   }
